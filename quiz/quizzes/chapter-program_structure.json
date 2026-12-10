@@ -1,0 +1,39 @@
+{
+  "id": "chapter/program_structure",
+  "title": "بنية البرنامج",
+  "version": 1,
+  "questions": [
+    {
+      "id": "binding-keyword",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "أي كلمة مفتاحية تُستخدم في الفصل لتعريف ارتباط (متغير)؟",
+      "options": [
+        "`let`",
+        "`def`",
+        "`var`",
+        "`bind`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "الكلمة `let` تدل على أن الجملة ستعرّف ارتباطًا، ويتبعها اسم الارتباط ثم قيمة اختيارية بعد `=`."
+    },
+    {
+      "id": "ten-square",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ماذا يطبع `let ten = 10; console.log(ten * ten);`؟",
+      "options": [
+        "10",
+        "20",
+        "100",
+        "1000"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "قيمة الارتباط `ten` هي 10، وضربها في نفسها يعطي 100."
+    }
+  ]
+}
