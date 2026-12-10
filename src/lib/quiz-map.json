@@ -2,6 +2,26 @@
   "host": ".book-content",
   "quizzes": {
     "/chapter/values_types_and_operators/": "quizzes/chapter-values_types_and_operators.json",
-    "/chapter/program_structure/": "quizzes/chapter-program_structure.json"
+    "/chapter/program_structure/": "quizzes/chapter-program_structure.json",
+    "/chapter/introduction/": "quizzes/chapter-introduction.json",
+    "/chapter/functions/": "quizzes/chapter-functions.json",
+    "/chapter/data_structures_objects_and_arrays/": "quizzes/chapter-data_structures_objects_and_arrays.json",
+    "/chapter/higher_order_functions/": "quizzes/chapter-higher_order_functions.json",
+    "/chapter/the_secret_life_of_objects/": "quizzes/chapter-the_secret_life_of_objects.json",
+    "/chapter/project_a_robot/": "quizzes/chapter-project_a_robot.json",
+    "/chapter/bugs_and_errors/": "quizzes/chapter-bugs_and_errors.json",
+    "/chapter/regular_expressions/": "quizzes/chapter-regular_expressions.json",
+    "/chapter/modules/": "quizzes/chapter-modules.json",
+    "/chapter/asynchronous_programming/": "quizzes/chapter-asynchronous_programming.json",
+    "/chapter/project_a_programming_language/": "quizzes/chapter-project_a_programming_language.json",
+    "/chapter/javascript_and_the_browser/": "quizzes/chapter-javascript_and_the_browser.json",
+    "/chapter/the_document_object_model/": "quizzes/chapter-the_document_object_model.json",
+    "/chapter/handling_events/": "quizzes/chapter-handling_events.json",
+    "/chapter/project_a_platform_game/": "quizzes/chapter-project_a_platform_game.json",
+    "/chapter/drawing_on_canvas/": "quizzes/chapter-drawing_on_canvas.json",
+    "/chapter/http_and_forms/": "quizzes/chapter-http_and_forms.json",
+    "/chapter/project_a_pixel_art_editor/": "quizzes/chapter-project_a_pixel_art_editor.json",
+    "/chapter/node_js/": "quizzes/chapter-node_js.json",
+    "/chapter/project_skill_sharing_website/": "quizzes/chapter-project_skill_sharing_website.json"
   }
 }
