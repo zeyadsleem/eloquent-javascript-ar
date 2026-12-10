@@ -1,0 +1,7 @@
+{
+  "host": ".book-content",
+  "quizzes": {
+    "/chapter/values_types_and_operators/": "quizzes/chapter-values_types_and_operators.json",
+    "/chapter/program_structure/": "quizzes/chapter-program_structure.json"
+  }
+}

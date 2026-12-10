@@ -1,0 +1,55 @@
+{
+  "id": "chapter/values_types_and_operators",
+  "title": "القيم والأنواع والمعاملات",
+  "version": 1,
+  "questions": [
+    {
+      "id": "nan-div",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نتيجة `0 / 0` في JavaScript؟",
+      "options": [
+        "0",
+        "`Infinity`",
+        "`NaN`",
+        "`undefined`"
+      ],
+      "answer": [
+        "2"
+      ],
+      "explanation": "`NaN` تعني «ليس عددًا»، وهي قيمة من النوع number تنتج عن عمليات لا تسفر عن نتيجة ذات معنى مثل `0 / 0` و`Infinity - Infinity`."
+    },
+    {
+      "id": "string-order",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نتيجة المقارنة `\"Z\" < \"a\"`؟",
+      "options": [
+        "true",
+        "false",
+        "`NaN`",
+        "خطأ في التنفيذ"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "ترتيب النصوص يقارن رموز Unicode محرفًا محرفًا، والحروف الكبيرة دائمًا أصغر من الحروف الصغيرة."
+    },
+    {
+      "id": "infinity-minus",
+      "type": "multiple-choice",
+      "difficulty": 1,
+      "prompt": "ما نتيجة `Infinity - 1`؟",
+      "options": [
+        "`Infinity`",
+        "`NaN`",
+        "1",
+        "`-Infinity`"
+      ],
+      "answer": [
+        "0"
+      ],
+      "explanation": "`Infinity - 1` تبقى `Infinity`، والوصول إلى `NaN` يحتاج عملية مثل `Infinity - Infinity`."
+    }
+  ]
+}
